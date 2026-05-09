@@ -13,6 +13,7 @@
 ## 🛠️ 技术栈
 
 ### 后端
+
 - Python 3.11+
 - FastAPI
 - Uvicorn
@@ -20,6 +21,7 @@
 - SQLite
 
 ### 前端
+
 - Vue 3
 - Vite
 - Element Plus
@@ -40,17 +42,14 @@
    # Windows
    setup.bat
    ```
-
 2. **启动服务**：
    ```bash
    # Windows
    start.bat
    ```
-
 3. **访问应用**：
-   - 前端：http://localhost:5173
-   - 后端 API：http://localhost:8081
-
+   - 前端：<http://localhost:5173>
+   - 后端 API：<http://localhost:8081>
 4. **停止服务**：
    ```bash
    # Windows
@@ -60,12 +59,14 @@
 ### 手动启动（可选）
 
 **后端启动：**
+
 ```bash
 cd image-recognition
 .venv\Scripts\python.exe -m uvicorn src.main:app --host 0.0.0.0 --port 8081
 ```
 
 **前端启动：**
+
 ```bash
 cd frontend
 npm run dev
@@ -101,6 +102,7 @@ agent-image/
 ## 🔌 API 接口
 
 ### 图片识别
+
 ```
 POST /api/analyze
 Content-Type: multipart/form-data
@@ -111,6 +113,7 @@ Content-Type: multipart/form-data
 ```
 
 ### 文本生成图片
+
 ```
 POST /api/generate/text2image
 Content-Type: application/json
@@ -125,6 +128,7 @@ Content-Type: application/json
 ```
 
 ### 图生图
+
 ```
 POST /api/generate/image2image
 Content-Type: multipart/form-data
@@ -138,6 +142,7 @@ Content-Type: multipart/form-data
 ```
 
 ### 文字扩写
+
 ```
 POST /api/text/expand
 Content-Type: application/json
@@ -152,6 +157,7 @@ Content-Type: application/json
 ```
 
 ### 健康检查
+
 ```
 GET /api/health
 ```
@@ -161,6 +167,7 @@ GET /api/health
 ### 默认模型
 
 项目默认使用 Ollama 本地模型：
+
 - **图片识别**: moondream
 - **图片生成**: flux-schnell
 - **文字扩写**: qwen2:7b
@@ -168,6 +175,7 @@ GET /api/health
 ### 添加外部平台
 
 在前端设置页面可以添加外部 API 平台（如 OpenAI、Stability AI 等），需要配置：
+
 - API 地址
 - API Key（如需要）
 - 默认模型名称
@@ -177,11 +185,13 @@ GET /api/health
 ### 安装依赖
 
 **后端：**
+
 ```bash
 pip install -r image-recognition/requirements.txt
 ```
 
 **前端：**
+
 ```bash
 cd frontend
 npm install
@@ -202,7 +212,7 @@ MIT License
 
 欢迎提交 Issue 和 Pull Request！
 
----
+***
 
 **项目名称**: 慧眼识图 (VisionAI Studio)
 **版本**: 1.0.0
